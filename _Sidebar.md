@@ -26,4 +26,4 @@
 
 ###FAQ
 * [[WP-CRM use the same user database as regular WordPress user management]]
-* [How do I add a new attribute?](How-do-I-add-a-new-attribute-in-WP-CRM-plugin%3F)
+* [How to add a new attribute?](How-to-add-a-new-attribute-in-WP-CRM-plugin)
